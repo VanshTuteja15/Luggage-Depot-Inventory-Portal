@@ -1,5 +1,5 @@
 import React from "react";
-import { ClerkProvider } from "@clerk/clerk-expo";
+import { ClerkProvider } from "@clerk/expo";
 import * as SecureStore from "expo-secure-store";
 import { AppNavigator } from "./src/navigation/AppNavigator";
 

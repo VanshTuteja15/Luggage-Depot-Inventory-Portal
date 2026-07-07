@@ -12,7 +12,7 @@ import {
 } from "react-native";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useSignIn } from "@clerk/clerk-expo";
+import { useSignIn } from "@clerk/expo";
 import { signinSchema, SigninFormData } from "../schemas/signinSchema";
 import { CustomInput } from "../components/CustomInput";
 import { PasswordInput } from "../components/PasswordInput";

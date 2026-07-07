@@ -1,6 +1,7 @@
 # Luggage Depot Inventory Portal
 
 Two projects that work together:
+
 - **luggage-depot-backend/** — Next.js API + Neon Postgres + Drizzle + Clerk
 - **LuggageDepotApp/** — the Expo mobile app (your assignment deliverable)
 
@@ -16,6 +17,7 @@ npm install -D drizzle-kit
 Copy in: `db/schema.ts`, `lib/db.ts`, `lib/auth.ts`, and everything under `app/api/`.
 
 Create `.env.local`:
+
 ```
 DATABASE_URL=your_neon_connection_string
 CLERK_SECRET_KEY=your_clerk_secret_key
@@ -23,6 +25,7 @@ NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
 ```
 
 Push the schema and deploy:
+
 ```bash
 npx drizzle-kit push
 vercel deploy
@@ -38,7 +41,7 @@ any extra code when they open location #4, #5...).
 ```bash
 npx create-expo-app@latest LuggageDepotApp --template
 cd LuggageDepotApp
-npx expo install @clerk/clerk-expo expo-secure-store expo-camera
+npx expo install @clerk/expo expo-secure-store expo-camera
 npx expo install react-hook-form zod @hookform/resolvers
 npx expo install @react-navigation/native @react-navigation/native-stack
 npx expo install react-native-screens react-native-safe-area-context
@@ -48,12 +51,14 @@ npx expo install @expo/vector-icons expo-status-bar
 Copy in everything under `src/` and the root `App.tsx`.
 
 Create `.env`:
+
 ```
 EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
 EXPO_PUBLIC_API_URL=https://your-deployed-backend.vercel.app
 ```
 
 Run it:
+
 ```bash
 npx expo start
 ```

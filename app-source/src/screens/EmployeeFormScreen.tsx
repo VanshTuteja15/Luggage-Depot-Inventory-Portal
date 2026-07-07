@@ -12,7 +12,7 @@ import {
 import { Ionicons } from "@expo/vector-icons";
 import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useAuth } from "@clerk/clerk-expo";
+import { useAuth } from "@clerk/expo";
 import { employeeSchema, EmployeeFormData } from "../schemas/employeeSchema";
 import { CustomInput } from "../components/CustomInput";
 import { PrimaryButton } from "../components/PrimaryButton";

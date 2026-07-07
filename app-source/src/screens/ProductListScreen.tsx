@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { View, Text, StyleSheet, SafeAreaView, FlatList, Pressable } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import { useAuth, useOrganization } from "@clerk/clerk-expo";
+import { useAuth, useOrganization } from "@clerk/expo";
 import { api, Product } from "../api/client";
 import { colors } from "../theme/colors";
 import { spacing, radius, typography } from "../theme/spacing";
